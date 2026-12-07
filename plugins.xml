@@ -21,7 +21,7 @@
         <qgis_maximum_version>3.99</qgis_maximum_version>
         <author_name>Tomasz Kamiński</author_name>
         <file_name>KBGiTR_GeoView.0.1.0.zip</file_name>
-        <download_url>https://raw.githubusercontent.com/kbgitr-gis/KBGiTR-plugins/main/plugins/KBGiTR_GeoView.0.1.0.zip</download_url>
+        <download_url>https://kbgitr-gis.github.io/KBGiTR-plugins/plugins/KBGiTR_GeoView.0.1.0.zip</download_url>
         <category>Vector</category>
         <experimental>True</experimental>
         <deprecated>False</deprecated>
